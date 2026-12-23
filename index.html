@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>智学领航 StudyAI Hub — 大学生 AI 大模型原理科普与实战入门平台</title>
+  <meta name="description" content="计科2503《WEB前端技术》期末项目（主题K：AI大模型介绍）：科普 DeepSeek、通义千问、Kimi 等主流 AI 大模型原理、应用场景与使用技巧。" />
+  <link rel="icon" type="image/png" href="assets/icons/logo.png" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <img src="assets/icons/logo.png" alt="StudyAI Hub 标志" class="brand-logo" width="36" height="36" />
+        <div>
+          <span class="brand-title">智学领航 StudyAI Hub</span>
+          <span class="brand-sub">主题 K · AI 大模型入门科普站</span>
+        </div>
+      </a>
+
+      <button id="navToggle" class="nav-toggle" type="button" aria-label="展开或收起导航菜单" aria-expanded="false">☰ 菜单</button>
+
+      <nav id="navLinks" class="nav-links" aria-label="主导航">
+        <a href="#principles">模型原理</a>
+        <a href="#tools">主流大模型</a>
+        <a href="#cases">场景与技巧</a>
+        <a href="#qa-wall">互动问答墙</a>
+        <div class="theme-menu-wrap" id="themeMenuWrap">
+          <button id="themeToggleBtn" type="button" class="btn btn-outline btn-sm theme-trigger" aria-haspopup="menu" aria-expanded="false">
+            <span id="themeToggleLabel">主题：清爽科技</span>
+            <span class="theme-caret" aria-hidden="true">▾</span>
+          </button>
+          <div id="themeDropdown" class="theme-dropdown" role="menu" aria-label="选择页面主题模式">
+            <button type="button" class="theme-option active" role="menuitemradio" data-theme-option="light" aria-checked="true">
+              <span class="theme-swatch theme-swatch-light" aria-hidden="true"></span>
+              <span>清爽科技</span>
+              <span class="theme-check" aria-hidden="true">✓</span>
+            </button>
+            <button type="button" class="theme-option" role="menuitemradio" data-theme-option="warm" aria-checked="false">
+              <span class="theme-swatch theme-swatch-warm" aria-hidden="true"></span>
+              <span>暖纸阅读</span>
+              <span class="theme-check" aria-hidden="true">✓</span>
+            </button>
+            <button type="button" class="theme-option" role="menuitemradio" data-theme-option="dark" aria-checked="false">
+              <span class="theme-swatch theme-swatch-dark" aria-hidden="true"></span>
+              <span>夜间深色</span>
+              <span class="theme-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero 区 -->
+    <section id="top" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="hero-kicker">《WEB 前端技术》期末项目 · 主题 K：AI 大模型介绍</span>
+          <h1>主流 AI 大模型<br />原理科普与实战入门平台</h1>
+          <p class="hero-desc">
+            专为大学生打造的 AI 大模型入门网站：一文读懂 <strong>Token、Transformer 与 AI 幻觉</strong>，横向对比 <strong>DeepSeek、通义千问、Kimi</strong> 等 18 款先进模型，掌握 6 大高频场景的 <strong>RTCO 提问技巧</strong>，并内置答辩现场高互动问答墙。
+          </p>
+          <div class="hero-actions">
+            <a href="#principles" class="btn btn-primary">体验大模型原理实验室</a>
+            <a href="#tools" class="btn btn-outline">浏览 18 款主流先进 AI</a>
+            <a href="#qa-wall" class="btn btn-outline">参与现场互动提问</a>
+          </div>
+          <div class="hero-metrics">
+            <div><strong>4 大原理</strong><span>Token 切分实时互动</span></div>
+            <div><strong>18 款模型</strong><span>中外第一梯队全覆盖</span></div>
+            <div><strong>6 大场景</strong><span>RTCO 技巧 + 防抄袭组装</span></div>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="assets/images/hero-llm.jpg" alt="开发者在笔记本电脑上编写代码与调试算法的实拍场景" loading="eager" />
+        </div>
+      </div>
+    </section>
+
+    <!-- 模块 1：AI 大模型核心原理交互实验室 -->
+    <section id="principles" class="section-block">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">01 · 懂原理（告别把 AI 当“黑盒魔法”）</span>
+          <h2>AI 大模型核心原理交互实验室</h2>
+          <p>用生活化类比讲透 4 大底层机制，并亲手体验“大模型眼中的文本 Token”与“场景选型速配”。</p>
+        </div>
+
+        <div id="principleGrid" class="principle-grid"></div>
+
+        <div class="lab-grid">
+          <div class="lab-panel">
+            <h3>互动实验 1：Token 实时切分与上下文窗口体验器</h3>
+            <p class="muted-text" style="font-size:0.9rem;">输入任意中英文或代码，观察模型如何把文本切分成 Token 块（教学估算，答辩可由台下同学出题）。</p>
+            <textarea id="tokenInput" class="token-input" aria-label="输入体验文本">DeepSeek、通义千问和 Kimi 各有什么擅长场景？请用通俗语言解释 Token。</textarea>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <button type="button" id="tokenSampleBtn" class="btn btn-outline btn-sm">填入答辩演示长句</button>
+            </div>
+            <div class="token-stats">
+              <div class="token-stat-box"><strong id="tokenCharCount">0</strong><span>总字符数</span></div>
+              <div class="token-stat-box"><strong id="tokenEstCount">0</strong><span>估算 Token 块</span></div>
+              <div class="token-stat-box"><strong id="tokenWindowPct">0%</strong><span>占 128K 窗口比</span></div>
+            </div>
+            <div id="tokenChips" class="token-chips" aria-live="polite"></div>
+          </div>
+
+          <div class="lab-panel">
+            <h3>互动实验 2：主流大模型选型速配器</h3>
+            <p class="muted-text" style="font-size:0.9rem;">点击你当前最常遇到的学习任务，即刻匹配最合适的主流大模型与提问技巧：</p>
+            <div id="matcherBtns" class="matcher-btns"></div>
+            <div id="matcherResult" class="matcher-result" aria-live="polite"></div>
+            <img src="assets/images/principle-prism.jpg" alt="现代化数据中心算力服务器机柜集群实拍图" style="width:100%;border-radius:12px;margin-top:14px;max-height:190px;object-fit:cover;" loading="lazy" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 模块 2：主流 AI 大模型全景图谱与网址库 -->
+    <section id="tools" class="section-block section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">02 · 认工具（拒绝套壳广告站，直达官方入口）</span>
+          <h2>主流 AI 大模型全景对比与官方网址库</h2>
+          <p>横向对比 DeepSeek、通义千问、Kimi、腾讯元宝、智谱清言、Gemini、ChatGPT、Claude 与 Grok 等 18 款中外前沿 AI，支持四维筛选与现场新增。</p>
+        </div>
+
+        <div id="flagshipCompareGrid" class="flagship-compare-grid" aria-label="主流 AI 大模型核心特性对比卡片"></div>
+
+        <div class="tools-toolbar">
+          <div id="toolCategoryFilters" class="filter-group" role="group" aria-label="按模型分类筛选">
+            <button type="button" class="filter-chip active" data-cat="全部">全部</button>
+            <button type="button" class="filter-chip" data-cat="通用大模型">通用大模型</button>
+            <button type="button" class="filter-chip" data-cat="论文长文">论文长文</button>
+            <button type="button" class="filter-chip" data-cat="编程开发">编程开发</button>
+            <button type="button" class="filter-chip" data-cat="演示创作">演示创作</button>
+          </div>
+          <div class="tool-controls">
+            <label class="checkbox-pill"><input type="checkbox" id="onlyDirectCN" /> 仅看国内直连</label>
+            <label class="checkbox-pill"><input type="checkbox" id="onlyFav" /> 仅看我的收藏</label>
+            <input type="search" id="toolSearchInput" class="search-input" placeholder="搜索 DeepSeek、千问、Kimi..." aria-label="搜索 AI 工具" />
+          </div>
+        </div>
+
+        <p id="toolCountHint" class="muted-text" style="margin-bottom:14px;"></p>
+        <div id="toolsGrid" class="tools-grid"></div>
+
+        <details class="custom-tool-box" style="margin-top:22px;">
+          <summary>+ 添加我常用的 AI 大模型网址（答辩现场可实时加入并本地保存）</summary>
+          <form id="addToolForm" class="form-grid" novalidate>
+            <label>模型/工具名称 *<input type="text" id="customToolName" required placeholder="例如：智谱清言 / 讯飞星火" /></label>
+            <label>官方网站 URL *<input type="url" id="customToolUrl" required placeholder="必须以 https:// 开头" /></label>
+            <label>所属分类
+              <select id="customToolCat">
+                <option value="通用大模型">通用大模型</option>
+                <option value="论文长文">论文长文</option>
+                <option value="编程开发">编程开发</option>
+                <option value="演示创作">演示创作</option>
+              </select>
+            </label>
+            <label>一句话使用技巧 *<input type="text" id="customToolDesc" required placeholder="说明它最擅长什么场景" /></label>
+            <label class="checkbox-pill" style="align-self:end;"><input type="checkbox" id="customToolCN" checked /> 支持国内直连</label>
+            <div style="align-self:end;"><button type="submit" class="btn btn-primary">添加到网址库</button></div><p id="customToolError" class="error-text" style="grid-column:1 / -1;margin:0;"></p>
+          </form>
+        </details>
+      </div>
+    </section>
+
+    <!-- 模块 3：6 大应用场景实战对比 & Prompt 使用技巧组装器 -->
+    <section id="cases" class="section-block">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">03 · 学技巧（从“随便问”升级为 RTCO 高效提问）</span>
+          <h2>6 大应用场景实战对比 &amp; Prompt 使用技巧组装器</h2>
+          <p>对比低效盲问与结构化高效提问，一键复制并在下方实时拼装你的专属防抄袭、防幻觉提示词。</p>
+        </div>
+
+        <div id="caseTabs" class="filter-group" role="tablist" aria-label="选择应用场景"></div>
+        <div id="caseDetail" class="case-detail-card" aria-live="polite"></div>
+
+        <div class="builder-card" style="margin-top:24px;">
+          <h3>大学生专属 Prompt 使用技巧组装器（RTCO 法则）</h3>
+          <div class="builder-grid">
+            <div class="builder-form">
+              <label>1. 选择应用场景
+                <select id="pbSubject">
+                  <option value="编程与算法">编程与算法（推荐 DeepSeek / 通义灵码）</option>
+                  <option value="高数与理工">高数与理工（推荐 DeepSeek / 通义千问）</option>
+                  <option value="论文与长文">论文与长文（推荐 Kimi / 秘塔 AI）</option>
+                  <option value="英语与写作">英语与写作（推荐 通义千问 / 豆包）</option>
+                  <option value="期末复习">期末复习（推荐 Kimi / DeepSeek）</option>
+                  <option value="项目答辩">项目答辩（推荐 通义千问 / WPS AI）</option>
+                </select>
+              </label>
+              <label>2. 输入你的具体任务或卡壳问题
+                <input type="text" id="pbTopic" placeholder="例如：帮我理清 JavaScript 闭包与事件循环的执行顺序" value="用通俗例子讲清 Transformer 注意力机制与 Token 窗口" />
+              </label>
+              <div class="builder-checks">
+                <label><input type="checkbox" id="pbSocratic" checked /> 开启防抄袭苏格拉底引导（先给思路，不直接代写）</label>
+                <label><input type="checkbox" id="pbAntiHallucination" checked /> 开启防幻觉约束（不确定处明确标注，严禁编造文献）</label>
+                <label><input type="checkbox" id="pbStepByStep" checked /> 要求分步拆解并附带 1 道自测变式题</label>
+              </div>
+            </div>
+            <div class="builder-output">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+                <strong>实时生成的高质量提示词</strong>
+                <button type="button" id="pbCopyBtn" class="btn btn-primary btn-sm">一键复制提示词</button>
+              </div>
+              <pre id="pbPreview" class="prompt-preview"></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 模块 4：答辩现场高人气互动问答墙 -->
+    <section id="qa-wall" class="section-block section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">04 · 现场互动（问题越多，项目越受欢迎！）</span>
+          <h2>AI 大模型热门问答 &amp; 答辩现场互动提问墙</h2>
+          <p>欢迎老师与同学点击“我也想问 +1”为最关心的问题投票，或在右侧直接抛出新问题——实时上墙，现场解答！</p>
+        </div>
+
+        <div class="qa-header-bar">
+          <div class="qa-counter">
+            当前累计互动问题：<span id="qaTotalCount">6</span> 个 · 全场关注热度：<span id="qaTotalVotes">0</span> 票
+          </div>
+          <span class="muted-text" style="font-size:0.88rem;">数据实时保存在本地 localStorage，按热度自动置顶排序</span>
+        </div>
+
+        <div class="qa-grid">
+          <div id="qaList" class="qa-list"></div>
+
+          <aside class="qa-ask-card">
+            <img src="assets/images/qa-seminar.jpg" alt="高校报告厅课堂演讲与师生互动研讨实拍现场" loading="lazy" />
+            <h3 style="margin-bottom:8px;">向我们抛出你的问题！</h3>
+            <p class="muted-text" style="font-size:0.88rem;margin-bottom:12px;">关于 DeepSeek/千问/Kimi 选型、大模型原理、Prompt 技巧或网站源码，欢迎随时提问：</p>
+            <form id="qaAskForm" class="stack-form" novalidate>
+              <label>你的问题 *
+                <textarea id="qaQuestionInput" rows="3" required placeholder="例如：本地部署开源大模型需要多大显存？"></textarea>
+              </label>
+              <label>问题分类
+                <select id="qaTagSelect">
+                  <option value="模型选型">模型选型</option>
+                  <option value="原理科普">原理科普</option>
+                  <option value="使用技巧">使用技巧</option>
+                  <option value="前端技术">前端技术</option>
+                  <option value="学术诚信">学术诚信</option>
+                </select>
+              </label>
+              <label>提问人昵称（可选）
+                <input type="text" id="qaAuthorInput" placeholder="例如：前排同学 / 评委老师" />
+              </label>
+              <button type="submit" class="btn btn-primary" style="width:100%;">提交问题并实时上墙</button>
+            </form>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 权威参考来源 -->
+    <section id="references" class="section-block">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">权威出处与学术合规</span>
+          <h2>官方参考来源</h2>
+          <p>本站收录的全部大模型入口均经官方渠道核验，无任何套壳镜像或付费推广链接。</p>
+        </div>
+        <div id="refGrid" class="ref-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>智学领航 StudyAI Hub</strong> ·《WEB 前端技术》期末项目（主题 K：AI 大模型介绍）</p>
+      <p class="muted-text" style="font-size:0.85rem;margin-top:4px;">纯原生 HTML5 + CSS3 + ES6+ 构建 · 双击 index.html 零依赖运行 · 零外部 CDN 依赖 · 断网秒开运行</p>
+    </div>
+  </footer>
+
+  <button id="backToTopBtn" class="back-to-top-btn" type="button" aria-label="回到页面首部" title="回到页面首部">↑ 顶部</button>
+  <div id="globalToast" class="toast" role="status" aria-live="polite"></div>
+  <script src="js/data.js"></script>
+  <script src="js/principles.js"></script>
+  <script src="js/tools.js"></script>
+  <script src="js/cases.js"></script>
+  <script src="js/qa.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
